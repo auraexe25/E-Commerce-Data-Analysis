@@ -33,5 +33,5 @@ The dataset includes order, customer, product, sales, and shipping fields. The a
 ```
 
 ## Author
-Created and maintained by [auarexe25](https://github.com/auarexe25).
+Created and maintained by [Veena Sahu](https://github.com/auarexe25).
 
